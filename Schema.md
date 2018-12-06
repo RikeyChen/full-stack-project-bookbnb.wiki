@@ -94,5 +94,5 @@
 <br><br>
 
 # Potential/Bonus Features
-<p> This section is for features/ideas that Airbnb has but is not required on the MVPs. These may be implemented after the core MVP features have been added.</p>
+<p> This section is for schema-related changes that may arise from bonus features/ideas that Airbnb has but is not required on the MVPs. These may be implemented after the core MVP features have been added.</p>
 - users can have many liked spots
