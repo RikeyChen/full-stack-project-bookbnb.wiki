@@ -1,0 +1,64 @@
+# Sample State
+
+```js
+{
+  entities: {
+    users: {
+      1: {
+        id: 1,
+        email: "awesomeemail@email.com"
+      }
+    },
+    spots: {
+      1: {
+        id: 1,
+        userId: 1,
+        description: "Best spot in the bay!",
+        numBedrooms: 4,
+        maxGuests: 5,
+        numBeds: 4,
+        numBathrooms: 2.5,
+        kitchen: true,
+        heating: true,
+        wifi: true,
+        pets: false,
+        parking: false,
+        tv: true,
+        streetAddress: "1234 5th Street",
+        city: "San Francisco",
+        zipCode: "90041"
+      }
+    },
+    reviews: {
+      1: {
+        id: 1,
+        userId: 1,
+        spotId: 1,
+        body: "Best place ever!",
+        rating: 5,
+        createdAt: "2018-12-05"
+      }
+    },
+    bookings: {
+      1: {
+        id: 1,
+        userId: 1,
+        spotId: 1,
+        cost: 75,
+        startDate: 2018-12-05,
+        endDate: 2018-12-10,
+        numGuests: 4
+      }
+    }
+  },
+  ui: {
+    loading: true/false
+  },
+  errors: {
+    login: ["Incorrect username/password combination"],
+    bookingsForm: ["Start date is required"]
+    bookingsForm: ["End date is required"]
+  },
+  session: { currentUserId: 1 }
+}
+```
