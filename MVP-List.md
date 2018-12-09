@@ -1,5 +1,3 @@
-# MVP List
-
 Bookbnb, inspired by Airbnb, is an online marketplace that allows its users to offer lodging to other users.
 
 ## 1. Hosting on Heroku (12/11/2018)
