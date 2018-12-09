@@ -1,4 +1,4 @@
-# Welcome to Bookbnb!
+# Welcome to the Bookbnb wiki!
 
 [Bookbnb Live]()
 
