@@ -3,6 +3,9 @@
 ------------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
 `email     `      | string    | not null, indexed, unique
+`first_name     ` | string    | not null
+`last_name      ` | string    | not null
+`email     `      | string    | not null, indexed, unique
 `password_digest` | string    | not null
 `session_token`   | string    | not null, indexed, unique
 `created_at   `   | string    | not null
@@ -12,19 +15,21 @@
 
   - index on email, unique: true
   - index on session_token, unique: true
-  - users can have many spots (ie. users can be hosts so they can have spots)
+  - users can have many listings (ie. users can be hosts)
   - users can have many bookings(trips)
 
 
 ---
 <br><br>
 
-## `spots`
+## `listings`
  Column Name      | Data type | Details
 ------------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
-`user_id   `      | string    | not null, indexed, unique
+`name   `         | string    | not null
+`host_id   `      | string    | not null, indexed
 `description`     | text      | not null
+`price        `   | integer   | not null
 `num_bedrooms `   | integer   | not null
 `max_guests   `   | integer   | not null
 `num_beds     `   | integer   | not null
@@ -36,8 +41,9 @@
 `parking       `  | boolean   | not null, default: false
 `tv            `  | boolean   | not null, default: false
 `street_address`  | string    | not null
-`city	         `  | string    | not null
-`zip_code	     `  | string    | not null
+`city	         `  | string    | not null, indexed
+`zip_code	     `  | string    | not null, indexed
+`country	     `  | string    | not null, indexed
 `lat	     `      | decimal   | not null
 `lng	     `      | decimal   | not null
 `created_at   `   | string    | not null
@@ -46,8 +52,9 @@
 ---
 
   - index on user_id, unique: true
-  - a spot belongs_to a host
-  - a spot has many bookings
+  - index on city, zip_code, country
+  - a listing belongs_to a host
+  - a listing has many bookings
   - has unavailable_dates through bookings
   - has an average_rating through reviews
 
@@ -58,8 +65,8 @@
  Column Name      | Data type | Details
 ------------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
-`user_id   `      | integer   | not null, indexed, unique
-`spot_id    `     | integer   | not null, indexed
+`author_id   `    | integer   | not null, indexed
+`listing_id `     | integer   | not null, indexed
 `body         `   | text      | not null
 `rating       `   | integer   | not null
 `created_at   `   | string    | not null
@@ -67,10 +74,10 @@
 
 ---
 
-- index on user_id, unique: true
-- index on spot_id
-- belongs to a spot
-- belongs to a user(guest/renter)
+- index on author_id
+- index on listing_id
+- belongs to a listing
+- belongs to an author(guest)
 - timestamps show how long ago the review was posted
 
 <br><br>
@@ -79,18 +86,17 @@
  Column Name      | Data type | Details
 ------------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
-`user_id   `      | integer   | not null, indexed, unique
-`spot_id    `     | integer   | not null, indexed
-`cost         `   | integer   | not null
-`start_date`      | date      | not null
-`end_date`        | date      | not null
+`guest_id   `     | integer   | not null, indexed, unique
+`listing_id    `  | integer   | not null, indexed
+`checkin_date`    | date      | not null
+`checkout_date`   | date      | not null
 `num_guests`      | date      | not null
 `created_at   `   | string    | not null
 `updated_at   `   | string    | not null
 
 ---
- - belongs to a spot
- - belongs to a user
+ - belongs to a listing
+ - belongs to a guest
  - num_guests can't be more than spots.max_guests
 
 <br><br>

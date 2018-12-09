@@ -29,6 +29,6 @@ Bookbnb, inspired by Airbnb, is an online marketplace that allows its users to o
 ## 6. Reviews (12/20/2018, 1 day)
   - Logged in users can post reviews on listings they've booked before
   - Logged in users can delete their own reviews
-  - Reviews contributes to the overall rating of the listing
+  - Reviews contribute to the overall rating of the listing
 
 ## 7. Production README (12/21/2018, 0.5 days)
