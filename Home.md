@@ -1,4 +1,4 @@
-# Welcome to my full stack project!
+# Welcome to Bookbnb!
 
 - [MVP list](mvp-list)
 - [Schema](schema)
