@@ -38,6 +38,8 @@
 `street_address`  | string    | not null
 `city	         `  | string    | not null
 `zip_code	     `  | string    | not null
+`lat	     `      | decimal   | not null
+`lng	     `      | decimal   | not null
 `created_at   `   | string    | not null
 `updated_at   `   | string    | not null
 

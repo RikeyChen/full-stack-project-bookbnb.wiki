@@ -26,7 +26,9 @@
         tv: true,
         streetAddress: "1234 5th Street",
         city: "San Francisco",
-        zipCode: "90041"
+        zipCode: "90041",
+        lat: 37.775785,
+        lng: -122.445979
       }
     },
     reviews: {
