@@ -1,6 +1,6 @@
 # Welcome to Bookbnb!
 
-[Bookbnb Live](bookbnb)
+[Bookbnb Live]()
 
 - [MVP list](mvp-list)
 - [Schema](schema)
