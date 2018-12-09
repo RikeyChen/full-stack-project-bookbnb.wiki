@@ -5,5 +5,5 @@
 - [MVP list](mvp-list)
 - [Schema](schema)
 - [Sample State](sample-state)
-- [Frontend Routes and Components](frontend-routes)
+- [Frontend Routes](frontend-routes)
 - [Backend Routes](backend-routes)
