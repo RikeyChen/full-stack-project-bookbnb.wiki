@@ -4,14 +4,17 @@
     users: {
       1: {
         id: 1,
-        email: "awesomeemail@email.com"
+        email: "awesomeemail@email.com",
+        firstName: "Bob",
+        lastName: "Builder"
       }
     },
     spots: {
       1: {
         id: 1,
         userId: 1,
-        description: "Best spot in the bay!",
+        name: "Best spot in the bay!",
+        description: "Cozy home in the sunset district of San Francisco.",
         numBedrooms: 4,
         maxGuests: 5,
         numBeds: 4,
