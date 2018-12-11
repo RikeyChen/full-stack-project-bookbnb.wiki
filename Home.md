@@ -1,6 +1,6 @@
 # Welcome to the Bookbnb wiki!
 
-[Bookbnb Live]()
+[Bookbnb Live](https://bookbnb.herokuapp.com/) - App is currently in development. Thank you for your patience!
 
 - [MVP list](mvp-list)
 - [Schema](schema)
