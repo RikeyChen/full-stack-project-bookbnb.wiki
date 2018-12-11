@@ -48,8 +48,8 @@
         id: 1,
         userId: 1,
         spotId: 1,
-        startDate: 2018-12-05,
-        endDate: 2018-12-10,
+        checkInDate: 2018-12-05,
+        checkOutDate: 2018-12-10,
         numGuests: 4
       }
     }
