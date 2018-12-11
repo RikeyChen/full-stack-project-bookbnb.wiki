@@ -9,12 +9,13 @@
         lastName: "Builder"
       }
     },
-    spots: {
+    listings: {
       1: {
         id: 1,
         userId: 1,
         name: "Best spot in the bay!",
         description: "Cozy home in the sunset district of San Francisco.",
+        price: 79,
         numBedrooms: 4,
         maxGuests: 5,
         numBeds: 4,
@@ -47,7 +48,6 @@
         id: 1,
         userId: 1,
         spotId: 1,
-        cost: 75,
         startDate: 2018-12-05,
         endDate: 2018-12-10,
         numGuests: 4

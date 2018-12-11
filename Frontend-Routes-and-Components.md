@@ -21,8 +21,13 @@
 
 - `/listings/:listingId`
   - `ListingShow`
+    - `ListingShowDetail`
+    - `CreateBookingForm`
     - `ListingReviewForm`
+    - `Map`
 
+### Optional/Bonus Routes:
+These routes/components are optional and can be added after all MVP items are satsified.
 - `/listings/create`
   - `CreateListingForm`
 
